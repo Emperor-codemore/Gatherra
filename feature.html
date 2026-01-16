@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Features | Intelligent Event Ecosystem by Gatherra</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: { sans: ['Inter', 'sans-serif'] },
+          colors: {
+            brand: {
+              dark: '#0f172a',
+              primary: '#4f46e5',
+              secondary: '#6366f1',
+              accent: '#f59e0b'
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    .glass { background: rgba(255, 255, 255, 0.8); backdrop-filter: blur(12px); }
+    .hero-gradient { background: radial-gradient(circle at top right, #4f46e5, #0f172a); }
+    .feature-card:hover { transform: translateY(-5px); transition: all 0.3s ease; }
+  </style>
+</head>
+
+<body class="bg-slate-50 text-slate-900 font-sans antialiased">
+
+  <header class="fixed w-full z-50 glass border-b border-slate-200">
+    <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+      <div class="flex items-center gap-2">
+        <div class="w-10 h-10 bg-brand-primary rounded-xl flex items-center justify-center text-white font-bold text-xl">G</div>
+        <span class="text-2xl font-bold tracking-tight text-brand-dark uppercase tracking-tighter">Gatherra</span>
+      </div>
+      <nav class="hidden lg:flex items-center space-x-10 text-sm font-semibold text-slate-600">
+        <a href="index.html" class="hover:text-brand-primary transition">Home</a>
+        <a href="about.html" class="hover:text-brand-primary transition">About</a>
+        <a href="features.html" class="text-brand-primary">Features</a>
+        <a href="pricing.html" class="hover:text-brand-primary transition">Pricing</a>
+      </nav>
+      <div class="hidden lg:flex items-center gap-4">
+        <button class="bg-brand-primary text-white px-6 py-2.5 rounded-full text-sm font-bold hover:shadow-lg transition">Get Started</button>
+      </div>
+    </div>
+  </header>
+
+  <section class="relative pt-48 pb-32 overflow-hidden hero-gradient text-white">
+    <div class="max-w-7xl mx-auto px-6 relative z-10 text-center">
+      <span class="inline-block py-1 px-4 rounded-full bg-white/10 border border-white/20 text-xs font-bold tracking-widest uppercase mb-6">
+        The Gatherra Ecosystem
+      </span>
+      <h1 class="text-5xl lg:text-7xl font-extrabold leading-tight mb-8">
+        Powerful Tools for <br/><span class="text-indigo-300">Exceptional Events.</span>
+      </h1>
+      <p class="text-xl text-indigo-100 leading-relaxed max-w-3xl mx-auto">
+        Everything you need to plan, sell, manage, and analyze events on a single, reliable platform designed to eliminate operational stress.
+      </p>
+    </div>
+  </section>
+
+  <section class="py-24 bg-white">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-4">
+        <div class="max-w-xl">
+          <h2 class="text-3xl font-bold text-brand-dark">Core Platform Capabilities</h2>
+          <p class="text-slate-500 mt-4">Built for organizers who value efficiency and audience engagement.</p>
+        </div>
+        <div class="h-1 w-24 bg-brand-primary rounded-full hidden md:block"></div>
+      </div>
+
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div class="p-8 rounded-3xl bg-slate-50 border border-slate-100 feature-card">
+          <div class="w-12 h-12 bg-indigo-600 rounded-xl flex items-center justify-center text-white mb-6">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6V4m0 2a2 2 0 100 4m0-4a2 2 0 110 4m-6 8a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4m6 6v10m6-2a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4"></path></svg>
+          </div>
+          <h4 class="text-xl font-bold mb-4">Intelligent Ticketing</h4>
+          <p class="text-slate-600 text-sm leading-relaxed">Sell tickets securely with multiple types, pricing tiers, and availability limits—all streamlined to reduce your operational burden.</p>
+        </div>
+
+        <div class="p-8 rounded-3xl bg-slate-50 border border-slate-100 feature-card">
+          <div class="w-12 h-12 bg-indigo-600 rounded-xl flex items-center justify-center text-white mb-6">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v1m6 11h2m-6 0h-2v4m0-11v3m0 0h.01M12 12h4.01M16 20h4M4 12h4m12 0h.01M5 8h2a1 1 0 001-1V5a1 1 0 00-1-1H5a1 1 0 00-1 1v2a1 1 0 001 1zm12 0h2a1 1 0 001-1V5a1 1 0 00-1-1h-2a1 1 0 00-1 1v2a1 1 0 001 1zM5 20h2a1 1 0 001-1v-2a1 1 0 00-1-1H5a1 1 0 00-1 1v2a1 1 0 001 1z"></path></svg>
+          </div>
+          <h4 class="text-xl font-bold mb-4">QR-Based Access</h4>
+          <p class="text-slate-600 text-sm leading-relaxed">Fast, secure check-in with unique QR validation for every attendee, ensuring a smooth discovery-to-entry process.</p>
+        </div>
+
+        <div class="p-8 rounded-3xl bg-slate-50 border border-slate-100 feature-card">
+          <div class="w-12 h-12 bg-indigo-600 rounded-xl flex items-center justify-center text-white mb-6">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"></path></svg>
+          </div>
+          <h4 class="text-xl font-bold mb-4">Actionable Analytics</h4>
+          <p class="text-slate-600 text-sm leading-relaxed">Turn data into decisions. Monitor performance metrics, sales trends, and attendance rates in real-time.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="py-24 bg-slate-900 text-white">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="text-center mb-20">
+        <h2 class="text-4xl font-bold mb-4">Professional Management Suite</h2>
+        <p class="text-slate-400 max-w-2xl mx-auto">Scalable infrastructure designed for event professionals and large-scale institutions.</p>
+      </div>
+
+      <div class="grid lg:grid-cols-2 gap-12">
+        <div class="flex gap-6 p-8 rounded-3xl bg-white/5 border border-white/10">
+            <div class="w-12 h-12 bg-indigo-500 rounded-full flex-shrink-0 flex items-center justify-center font-bold">1</div>
+            <div>
+                <h4 class="text-xl font-bold mb-2">Multi-Event Ecosystem</h4>
+                <p class="text-slate-400">Manage recurring programs or multiple events across locations from a single digital dashboard.</p>
+            </div>
+        </div>
+        <div class="flex gap-6 p-8 rounded-3xl bg-white/5 border border-white/10">
+            <div class="w-12 h-12 bg-indigo-500 rounded-full flex-shrink-0 flex items-center justify-center font-bold">2</div>
+            <div>
+                <h4 class="text-xl font-bold mb-2">Custom Branding</h4>
+                <p class="text-slate-400">Reflect your brand identity with customizable event pages, including logos, colors, and specific imagery.</p>
+            </div>
+        </div>
+        <div class="flex gap-6 p-8 rounded-3xl bg-white/5 border border-white/10">
+            <div class="w-12 h-12 bg-indigo-500 rounded-full flex-shrink-0 flex items-center justify-center font-bold">3</div>
+            <div>
+                <h4 class="text-xl font-bold mb-2">Secure Settlements</h4>
+                <p class="text-slate-400">Reliable payment processing with clear transaction records and automated settlement tracking for transparency.</p>
+            </div>
+        </div>
+        <div class="flex gap-6 p-8 rounded-3xl bg-white/5 border border-white/10">
+            <div class="w-12 h-12 bg-indigo-500 rounded-full flex-shrink-0 flex items-center justify-center font-bold">4</div>
+            <div>
+                <h4 class="text-xl font-bold mb-2">Reporting & Exports</h4>
+                <p class="text-slate-400">Export detailed attendee lists and sales reports for accounting, follow-ups, and future event planning.</p>
+            </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="py-24 bg-white">
+    <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-16 items-center">
+      <div class="relative">
+        <div class="absolute -top-10 -left-10 w-40 h-40 bg-indigo-100 rounded-full blur-3xl opacity-50"></div>
+        <h3 class="text-3xl font-bold mb-8 relative z-10">Built for Every <span class="text-brand-primary italic">Gathering.</span></h3>
+        <ul class="space-y-4">
+          <li class="flex items-center gap-3 font-medium text-slate-700">
+            <div class="w-2 h-2 bg-indigo-600 rounded-full"></div> Conferences and Summits
+          </li>
+          <li class="flex items-center gap-3 font-medium text-slate-700">
+            <div class="w-2 h-2 bg-indigo-600 rounded-full"></div> Concerts and Social Functions
+          </li>
+          <li class="flex items-center gap-3 font-medium text-slate-700">
+            <div class="w-2 h-2 bg-indigo-600 rounded-full"></div> Workshops and Training
+          </li>
+          <li class="flex items-center gap-3 font-medium text-slate-700">
+            <div class="w-2 h-2 bg-indigo-600 rounded-full"></div> Faith-based Gatherings
+          </li>
+          <li class="flex items-center gap-3 font-medium text-slate-700">
+            <div class="w-2 h-2 bg-indigo-600 rounded-full"></div> Corporate Meetings
+          </li>
+        </ul>
+      </div>
+      <div class="bg-indigo-600 p-12 rounded-[3rem] text-white">
+        <h4 class="text-2xl font-bold mb-4">Scalability at Core</h4>
+        <p class="text-indigo-100 leading-relaxed mb-6">Whether you are hosting an intimate workshop or a large-scale international conference, Gatherra scales with you.</p>
+        <p class="text-sm font-bold uppercase tracking-widest text-indigo-300">A Trusted Digital Partner</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="py-24 bg-brand-primary text-white text-center">
+    <div class="max-w-3xl mx-auto px-6">
+      <h2 class="text-4xl font-bold mb-6">Plan Smarter. Host Better.</h2>
+      <p class="text-indigo-100 mb-10 text-lg">Experience the platform that handles the operational complexity so you can focus on the experience.</p>
+      <button class="bg-white text-brand-primary px-10 py-4 rounded-2xl font-bold text-lg hover:scale-105 transition shadow-2xl">Start Creating Free</button>
+    </div>
+  </section>
+
+  <footer class="bg-slate-950 text-slate-400 py-16 border-t border-slate-800">
+    <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-4 gap-12 text-left">
+      <div>
+        <div class="flex items-center gap-2 mb-6 text-white">
+          <div class="w-8 h-8 bg-indigo-600 rounded-lg flex items-center justify-center font-bold">G</div>
+          <span class="text-xl font-bold uppercase tracking-tighter">Gatherra</span>
+        </div>
+        <p class="text-sm">Eliminating technical stress from event management.</p>
+      </div>
+      <div>
+        <h4 class="text-white font-bold mb-6 uppercase text-xs tracking-widest">Navigation</h4>
+        <ul class="space-y-4 text-sm font-medium">
+          <li><a href="index.html" class="hover:text-white transition">Home</a></li>
+          <li><a href="about.html" class="hover:text-white transition">About</a></li>
+          <li><a href="pricing.html" class="hover:text-white transition">Pricing</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="text-white font-bold mb-6 uppercase text-xs tracking-widest">Legal</h4>
+        <ul class="space-y-4 text-sm font-medium">
+          <li><a href="#" class="hover:text-white transition">Privacy Policy</a></li>
+          <li><a href="#" class="hover:text-white transition">Terms of Service</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="text-white font-bold mb-6 uppercase text-xs tracking-widest">Connect</h4>
+        <p class="text-sm mb-4">Contact our support for a custom demo.</p>
+        <div class="w-full h-1 bg-slate-800 rounded-full"></div>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

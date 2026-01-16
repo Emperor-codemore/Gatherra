@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Your Gatherra Ticket</title>
+  <style>
+    body { font-family: 'Inter', Helvetica, Arial, sans-serif; background-color: #f8fafc; margin: 0; padding: 0; -webkit-font-smoothing: antialiased; }
+    .email-wrapper { width: 100%; background-color: #f8fafc; padding: 40px 0; }
+    .container { max-width: 600px; margin: 0 auto; background-color: #ffffff; border-radius: 24px; overflow: hidden; border: 1px solid #e2e8f0; }
+    .header { background-color: #4f46e5; padding: 32px; text-align: center; color: #ffffff; }
+    .ticket-body { padding: 32px; }
+    .event-title { font-size: 24px; font-weight: 800; color: #0f172a; margin-bottom: 8px; line-height: 1.2; }
+    .organizer { font-size: 14px; color: #6366f1; font-weight: 600; text-transform: uppercase; letter-spacing: 1px; }
+    .info-grid { display: table; width: 100%; margin-top: 32px; border-top: 1px solid #f1f5f9; padding-top: 24px; }
+    .info-item { display: table-cell; width: 50%; padding-bottom: 24px; }
+    .label { font-size: 10px; font-weight: 700; color: #94a3b8; text-transform: uppercase; letter-spacing: 1px; display: block; margin-bottom: 4px; }
+    .value { font-size: 15px; font-weight: 700; color: #1e293b; }
+    .qr-section { background-color: #f1f5f9; border-radius: 20px; padding: 32px; text-align: center; margin-top: 8px; }
+    .qr-box { background-color: #ffffff; padding: 16px; border-radius: 12px; display: inline-block; border: 1px solid #e2e8f0; }
+    .footer { padding: 32px; text-align: center; font-size: 12px; color: #94a3b8; }
+    .btn { background-color: #4f46e5; color: #ffffff; padding: 14px 24px; border-radius: 12px; text-decoration: none; font-weight: 700; display: inline-block; margin-top: 24px; }
+  </style>
+</head>
+<body>
+  <div class="email-wrapper">
+    <div class="container">
+      <div class="header">
+        <div style="font-weight: 900; font-size: 20px; letter-spacing: -1px;">GATHERRA</div>
+        <div style="font-size: 12px; opacity: 0.8; margin-top: 4px; text-transform: uppercase; font-weight: 600;">Booking Confirmed</div>
+      </div>
+
+      <div class="ticket-body">
+        <div class="organizer">Presented by TechAfrica Labs</div>
+        <h1 class="event-title">Global Tech Innovators Summit 2026</h1>
+        
+        <div class="info-grid">
+          <div class="info-item">
+            <span class="label">Date</span>
+            <span class="value">Oct 24, 2026</span>
+          </div>
+          <div class="info-item">
+            <span class="label">Time</span>
+            <span class="value">09:00 AM WAT</span>
+          </div>
+          <div class="info-item">
+            <span class="label">Attendee</span>
+            <span class="value">Adebayo Kolawole</span>
+          </div>
+          <div class="info-item">
+            <span class="label">Ticket Type</span>
+            <span class="value" style="color: #4f46e5;">VIP ACCESS</span>
+          </div>
+        </div>
+
+        <div class="info-item" style="display: block; width: 100%;">
+            <span class="label">Venue</span>
+            <span class="value">Lagos Oriental Hotel, Victoria Island</span>
+        </div>
+
+        <div class="qr-section">
+          <div class="qr-box">
+            <img src="https://api.qrserver.com/v1/create-qr-code/?size=150x150&data=GAT-882910" width="150" height="150" alt="Ticket QR Code">
+          </div>
+          <div style="margin-top: 16px;">
+            <span style="font-size: 12px; font-weight: 700; color: #64748b; letter-spacing: 2px;">SCAN TO ENTER</span>
+            <div style="font-family: monospace; font-size: 14px; color: #1e293b; margin-top: 4px;">ORDER ID: GAT-882910</div>
+          </div>
+        </div>
+
+        <div style="text-align: center;">
+            <a href="#" class="btn">View Order Details</a>
+        </div>
+      </div>
+
+      <div style="background-color: #fef3c7; padding: 16px 32px; border-left: 4px solid #f59e0b;">
+        <p style="font-size: 13px; color: #92400e; margin: 0; font-weight: 500;">
+          <strong>Gate Info:</strong> Please head to the VIP entrance with a valid form of ID and have this QR code ready.
+        </p>
+      </div>
+
+      <div class="footer">
+        <p>You received this email because you purchased a ticket via Gatherra.</p>
+        <p>© 2026 Gatherra Platform. Built for excellence.</p>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

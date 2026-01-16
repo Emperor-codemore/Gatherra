@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Gatherra | Event Management & Ticketing Platform</title>
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Tailwind Custom Config -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: '#1f2937',
+            accent: '#2563eb'
+          }
+        }
+      }
+    }
+  </script>
+</head>
+
+<body class="bg-gray-50 text-gray-800">
+
+  <!-- NAVBAR -->
+  <header class="bg-white shadow-sm fixed w-full z-50">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+      <h1 class="text-2xl font-bold text-accent">Gatherra</h1>
+
+      <nav class="hidden md:flex space-x-8 font-medium">
+        <a href="#" class="hover:text-accent">Home</a>
+        <a href="#" class="hover:text-accent">Features</a>
+        <a href="#" class="hover:text-accent">Pricing</a>
+        <a href="#" class="hover:text-accent">Events</a>
+        <a href="#" class="hover:text-accent">Contact</a>
+      </nav>
+
+      <button class="md:hidden" onclick="toggleMenu()">
+        <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="2"
+          viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round"
+            d="M4 6h16M4 12h16M4 18h16"/>
+        </svg>
+      </button>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div id="mobileMenu" class="hidden md:hidden bg-white px-6 pb-4">
+      <a class="block py-2 border-b">Home</a>
+      <a class="block py-2 border-b">Features</a>
+      <a class="block py-2 border-b">Pricing</a>
+      <a class="block py-2 border-b">Events</a>
+      <a class="block py-2">Contact</a>
+    </div>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section class="pt-32 pb-20 bg-gradient-to-br from-accent to-blue-800 text-white">
+    <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
+      <div>
+        <h2 class="text-4xl md:text-5xl font-bold leading-tight">
+          Plan Smarter.<br/> Sell Faster.<br/> Host Better Events.
+        </h2>
+        <p class="mt-6 text-lg text-blue-100">
+          Gatherra is a modern event management and ticketing platform designed
+          to help organizers manage events seamlessly—from registration to entry.
+        </p>
+        <div class="mt-8 flex flex-col sm:flex-row gap-4">
+          <button class="bg-white text-accent px-6 py-3 rounded-lg font-semibold hover:bg-gray-100">
+            Get Started
+          </button>
+          <button class="border border-white px-6 py-3 rounded-lg font-semibold hover:bg-white hover:text-accent">
+            Explore Features
+          </button>
+        </div>
+      </div>
+
+      <div class="hidden md:block">
+        <img src="https://images.unsplash.com/photo-1528605248644-14dd04022da1"
+             alt="Event"
+             class="rounded-2xl shadow-2xl"/>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section class="py-20">
+    <div class="max-w-7xl mx-auto px-6">
+      <h3 class="text-3xl font-bold text-center">Why Choose Gatherra</h3>
+      <p class="text-center text-gray-600 mt-4 max-w-2xl mx-auto">
+        Everything you need to manage events professionally, securely,
+        and at scale.
+      </p>
+
+      <div class="mt-12 grid sm:grid-cols-2 lg:grid-cols-4 gap-8">
+        <div class="bg-white p-6 rounded-xl shadow hover:shadow-lg transition">
+          <h4 class="font-semibold text-lg">Smart Ticketing</h4>
+          <p class="mt-2 text-sm text-gray-600">
+            Secure online ticket sales with QR-based validation.
+          </p>
+        </div>
+
+        <div class="bg-white p-6 rounded-xl shadow hover:shadow-lg transition">
+          <h4 class="font-semibold text-lg">Event Analytics</h4>
+          <p class="mt-2 text-sm text-gray-600">
+            Track sales, attendance, and revenue in real time.
+          </p>
+        </div>
+
+        <div class="bg-white p-6 rounded-xl shadow hover:shadow-lg transition">
+          <h4 class="font-semibold text-lg">Organizer Dashboard</h4>
+          <p class="mt-2 text-sm text-gray-600">
+            Manage events, attendees, and reports from one place.
+          </p>
+        </div>
+
+        <div class="bg-white p-6 rounded-xl shadow hover:shadow-lg transition">
+          <h4 class="font-semibold text-lg">Scalable & Reliable</h4>
+          <p class="mt-2 text-sm text-gray-600">
+            Built for both small gatherings and large conferences.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHO IT’S FOR -->
+  <section class="py-20 bg-gray-100">
+    <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-12">
+      <div>
+        <h3 class="text-3xl font-bold">Built for Every Event Organizer</h3>
+        <ul class="mt-6 space-y-4 text-gray-700">
+          <li>✔ Conferences and summits</li>
+          <li>✔ Concerts and entertainment events</li>
+          <li>✔ Faith-based gatherings</li>
+          <li>✔ Workshops and training programs</li>
+          <li>✔ Corporate meetings and launches</li>
+        </ul>
+      </div>
+
+      <div class="bg-white p-8 rounded-2xl shadow">
+        <h4 class="text-xl font-semibold">Attendee-Friendly Experience</h4>
+        <p class="mt-4 text-gray-600">
+          Attendees enjoy fast registration, mobile tickets,
+          instant confirmations, and seamless event entry.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CALL TO ACTION -->
+  <section class="py-20 bg-accent text-white text-center">
+    <h3 class="text-3xl font-bold">Start Hosting Better Events Today</h3>
+    <p class="mt-4 text-blue-100">
+      Join organizers who trust Gatherra to power their events.
+    </p>
+    <button class="mt-8 bg-white text-accent px-8 py-4 rounded-lg font-semibold hover:bg-gray-100">
+      Create Your First Event
+    </button>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-primary text-gray-300 py-10">
+    <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-3 gap-8">
+      <div>
+        <h4 class="text-lg font-semibold text-white">Gatherra</h4>
+        <p class="mt-2 text-sm">
+          A modern event management and ticketing platform.
+        </p>
+      </div>
+
+      <div>
+        <h4 class="text-lg font-semibold text-white">Company</h4>
+        <ul class="mt-2 space-y-2 text-sm">
+          <li>About</li>
+          <li>Features</li>
+          <li>Pricing</li>
+          <li>Contact</li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="text-lg font-semibold text-white">Legal</h4>
+        <ul class="mt-2 space-y-2 text-sm">
+          <li>Privacy Policy</li>
+          <li>Terms of Service</li>
+        </ul>
+      </div>
+    </div>
+
+    <p class="text-center text-sm mt-10">
+      © 2026 Gatherra. All rights reserved.
+    </p>
+  </footer>
+
+  <!-- JAVASCRIPT -->
+  <script>
+    function toggleMenu() {
+      const menu = document.getElementById('mobileMenu');
+      menu.classList.toggle('hidden');
+    }
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Gatherra | Intelligent Event Management & Ticketing</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: { sans: ['Inter', 'sans-serif'] },
+          colors: {
+            brand: {
+              dark: '#0f172a',
+              primary: '#4f46e5',
+              secondary: '#6366f1',
+              accent: '#f59e0b'
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    .glass { background: rgba(255, 255, 255, 0.8); backdrop-filter: blur(12px); }
+    .hero-gradient { background: radial-gradient(circle at top right, #4f46e5, #0f172a); }
+  </style>
+</head>
+
+<body class="bg-slate-50 text-slate-900 font-sans antialiased">
+
+  <header class="fixed w-full z-50 glass border-b border-slate-200">
+    <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+      <div class="flex items-center gap-2">
+        <div class="w-10 h-10 bg-brand-primary rounded-xl flex items-center justify-center text-white font-bold text-xl">G</div>
+        <span class="text-2xl font-bold tracking-tight text-brand-dark">Gatherra</span>
+      </div>
+
+      <nav class="hidden lg:flex items-center space-x-10 text-sm font-semibold text-slate-600">
+        <a href="#" class="hover:text-brand-primary transition">Features</a>
+        <a href="#" class="hover:text-brand-primary transition">For Organizers</a>
+        <a href="#" class="hover:text-brand-primary transition">For Attendees</a>
+        <a href="#" class="hover:text-brand-primary transition">Pricing</a>
+      </nav>
+
+      <div class="hidden lg:flex items-center gap-4">
+        <a href="#" class="text-sm font-semibold hover:text-brand-primary">Sign In</a>
+        <a href="#" class="bg-brand-primary text-white px-5 py-2.5 rounded-full text-sm font-bold hover:shadow-lg hover:shadow-indigo-200 transition">Create Event</a>
+      </div>
+
+      <button class="lg:hidden p-2 text-slate-600" onclick="toggleMenu()">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <section class="relative pt-40 pb-24 overflow-hidden hero-gradient text-white">
+    <div class="max-w-7xl mx-auto px-6 relative z-10">
+      <div class="grid lg:grid-cols-2 gap-16 items-center">
+        <div>
+          <span class="inline-block py-1 px-4 rounded-full bg-white/10 border border-white/20 text-xs font-bold tracking-widest uppercase mb-6">
+            Everything You Need in One Ecosystem
+          </span>
+          <h1 class="text-5xl lg:text-7xl font-extrabold leading-[1.1] mb-6">
+            Plan Smarter. <span class="text-indigo-300">Sell Faster.</span>
+          </h1>
+          <p class="text-xl text-indigo-100 leading-relaxed mb-10 max-w-lg">
+            Gatherra simplifies how events are planned, promoted, and experienced[cite: 3]. From private gatherings to multi-day conferences[cite: 9].
+          </p>
+          <div class="flex flex-wrap gap-4">
+            <button class="bg-white text-brand-primary px-8 py-4 rounded-xl font-bold text-lg hover:scale-105 transition">Start Hosting Free</button>
+            <button class="bg-transparent border border-white/30 text-white px-8 py-4 rounded-xl font-bold text-lg hover:bg-white/10 transition">Book a Demo</button>
+          </div>
+        </div>
+        <div class="relative">
+          <div class="absolute -top-20 -right-20 w-64 h-64 bg-indigo-500/20 blur-3xl rounded-full"></div>
+          <img src="https://images.unsplash.com/photo-1540575861501-7ad05823c95b?auto=format&fit=crop&q=80" alt="Dashboard Preview" class="rounded-3xl shadow-2xl border border-white/10">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="py-24 bg-white">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="text-center mb-20">
+        <h2 class="text-3xl font-bold mb-4">The Gatherra Standard</h2>
+        <p class="text-slate-500 max-w-2xl mx-auto">Built for organizers who value efficiency and transparency[cite: 4].</p>
+      </div>
+
+      <div class="grid md:grid-cols-4 gap-12">
+        <div class="text-center">
+          <div class="w-16 h-16 bg-indigo-50 rounded-2xl flex items-center justify-center text-brand-primary mx-auto mb-6">
+            <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+          </div>
+          <h3 class="font-bold text-xl mb-2">Simplicity</h3>
+          <p class="text-slate-500 text-sm">Streamlined tools that reduce your operational burden[cite: 13].</p>
+        </div>
+        <div class="text-center">
+          <div class="w-16 h-16 bg-indigo-50 rounded-2xl flex items-center justify-center text-brand-primary mx-auto mb-6">
+            <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+          </div>
+          <h3 class="font-bold text-xl mb-2">Reliability</h3>
+          <p class="text-slate-500 text-sm">Stable systems for ticketing and access control[cite: 14].</p>
+        </div>
+        <div class="text-center">
+          <div class="w-16 h-16 bg-indigo-50 rounded-2xl flex items-center justify-center text-brand-primary mx-auto mb-6">
+            <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"/></svg>
+          </div>
+          <h3 class="font-bold text-xl mb-2">Transparency</h3>
+          <p class="text-slate-500 text-sm">Clear reporting and real-time insights at your fingertips[cite: 15].</p>
+        </div>
+        <div class="text-center">
+          <div class="w-16 h-16 bg-indigo-50 rounded-2xl flex items-center justify-center text-brand-primary mx-auto mb-6">
+            <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 8V4m0 0h4M4 4l5 5m11-1V4m0 0h-4m4 0l-5 5M4 16v4m0 0h4m-4 0l5-5m11 5l-5-5m5 5v-4m0 4h-4"/></svg>
+          </div>
+          <h3 class="font-bold text-xl mb-2">Scalability</h3>
+          <p class="text-slate-500 text-sm">Designed to grow with events of any size or complexity[cite: 16].</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="py-24 bg-slate-900 text-white overflow-hidden">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="grid lg:grid-cols-2 gap-20 items-center">
+        <div>
+          <h2 class="text-4xl font-bold mb-8">Empowering Event Professionals</h2>
+          <div class="space-y-8">
+            <div class="flex gap-4">
+              <div class="flex-shrink-0 w-12 h-12 rounded-full bg-indigo-500 flex items-center justify-center font-bold">1</div>
+              <div>
+                <h4 class="text-xl font-bold mb-2">Real-Time Attendance Tracking</h4>
+                <p class="text-slate-400">Monitor your gate and guest list in real time with our intelligent platform[cite: 5, 7].</p>
+              </div>
+            </div>
+            <div class="flex gap-4">
+              <div class="flex-shrink-0 w-12 h-12 rounded-full bg-indigo-500 flex items-center justify-center font-bold">2</div>
+              <div>
+                <h4 class="text-xl font-bold mb-2">Secure QR-Entry</h4>
+                <p class="text-slate-400">Attendees benefit from mobile-friendly access and secure QR validation.</p>
+              </div>
+            </div>
+            <div class="flex gap-4">
+              <div class="flex-shrink-0 w-12 h-12 rounded-full bg-indigo-500 flex items-center justify-center font-bold">3</div>
+              <div>
+                <h4 class="text-xl font-bold mb-2">Actionable Analytics</h4>
+                <p class="text-slate-400">Turn data into decisions with performance metrics available instantly[cite: 5, 7].</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="bg-indigo-600 rounded-3xl p-8 relative">
+          <h3 class="text-2xl font-bold mb-4 italic">"Gatherra enables organizers to focus on delivering memorable experiences while the platform handles the operational complexity." </h3>
+          <p class="text-indigo-200">— The Gatherra Promise</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="bg-slate-950 text-slate-400 py-16 border-t border-slate-800">
+    <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-4 gap-12">
+      <div class="col-span-1 md:col-span-1">
+        <div class="flex items-center gap-2 mb-6">
+          <div class="w-8 h-8 bg-indigo-600 rounded-lg flex items-center justify-center text-white font-bold">G</div>
+          <span class="text-xl font-bold text-white">Gatherra</span>
+        </div>
+        <p class="text-sm">A dependable and intuitive event technology solution for communities and professionals[cite: 9].</p>
+      </div>
+      <div>
+        <h4 class="text-white font-bold mb-6 uppercase text-xs tracking-widest">Platform</h4>
+        <ul class="space-y-4 text-sm">
+          <li><a href="#" class="hover:text-white transition">Ticketing</a></li>
+          <li><a href="#" class="hover:text-white transition">Analytics</a></li>
+          <li><a href="#" class="hover:text-white transition">Discovery</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="text-white font-bold mb-6 uppercase text-xs tracking-widest">Solutions</h4>
+        <ul class="space-y-4 text-sm">
+          <li><a href="#" class="hover:text-white transition">Conferences</a></li>
+          <li><a href="#" class="hover:text-white transition">Faith Gatherings</a></li>
+          <li><a href="#" class="hover:text-white transition">Concerts</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="text-white font-bold mb-6 uppercase text-xs tracking-widest">Company</h4>
+        <ul class="space-y-4 text-sm">
+          <li><a href="#" class="hover:text-white transition">About Us</a></li>
+          <li><a href="#" class="hover:text-white transition">Contact Support</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="max-w-7xl mx-auto px-6 mt-16 pt-8 border-t border-slate-900 text-center text-xs">
+      © 2026 Gatherra Platform. Built for excellence.
+    </div>
+  </footer>
+
+  <script>
+    function toggleMenu() {
+      // Add mobile menu toggle logic here
+    }
+  </script>
+</body>
+</html>

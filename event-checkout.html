@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Booking Confirmed | Gatherra</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: { sans: ['Inter', 'sans-serif'] },
+          colors: {
+            brand: {
+              dark: '#0f172a',
+              primary: '#4f46e5',
+              secondary: '#6366f1',
+              accent: '#f59e0b'
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    .ticket-cutout {
+      background-image: radial-gradient(circle at 0 50%, transparent 12px, white 13px), 
+                        radial-gradient(circle at 100% 50%, transparent 12px, white 13px);
+      background-position: left center, right center;
+      background-size: 50% 100%;
+      background-repeat: no-repeat;
+    }
+    @media (max-width: 640px) {
+      .ticket-cutout { background-image: none; background-color: white; }
+    }
+    .confetti-slow { animation: bounce 3s infinite; }
+  </style>
+</head>
+
+<body class="bg-slate-50 text-slate-900 font-sans antialiased">
+
+  <header class="w-full py-6 px-6 flex justify-center">
+    <div class="flex items-center gap-2">
+      <div class="w-8 h-8 bg-brand-primary rounded-lg flex items-center justify-center text-white font-bold">G</div>
+      <span class="text-xl font-bold tracking-tight text-brand-dark uppercase">Gatherra</span>
+    </div>
+  </header>
+
+  <main class="max-w-2xl mx-auto px-6 pb-24">
+    
+    <div class="text-center mb-10">
+      <div class="w-20 h-20 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-6 text-green-600">
+        <svg class="w-10 h-10" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"></path>
+        </svg>
+      </div>
+      <h1 class="text-3xl font-extrabold text-brand-dark mb-2">You're Going!</h1>
+      <p class="text-slate-500">Your booking is confirmed. We've sent a copy of your ticket to <span class="font-bold text-slate-700">adebayo.k@email.com</span></p>
+    </div>
+
+    <div class="bg-white rounded-[2.5rem] shadow-2xl shadow-indigo-100 overflow-hidden border border-slate-100">
+      <div class="h-32 bg-brand-primary relative overflow-hidden">
+        <div class="absolute inset-0 opacity-20">
+            <svg width="100%" height="100%"><pattern id="pattern" x="0" y="0" width="40" height="40" patternUnits="userSpaceOnUse"><circle cx="20" cy="20" r="1" fill="white"/></pattern><rect width="100%" height="100%" fill="url(#pattern)"/></svg>
+        </div>
+        <div class="absolute bottom-4 left-8 text-white">
+            <p class="text-[10px] font-bold uppercase tracking-[0.2em] opacity-80">Order #GAT-882910</p>
+            <h2 class="text-lg font-bold">Global Tech Innovators Summit</h2>
+        </div>
+      </div>
+
+      <div class="p-8">
+        <div class="grid grid-cols-2 gap-y-6 mb-8">
+            <div>
+                <span class="text-[10px] font-bold text-slate-400 uppercase tracking-wider">Attendee</span>
+                <p class="font-bold text-slate-800">Adebayo Kolawole</p>
+            </div>
+            <div>
+                <span class="text-[10px] font-bold text-slate-400 uppercase tracking-wider">Ticket Type</span>
+                <p class="font-bold text-brand-primary">VIP Access</p>
+            </div>
+            <div>
+                <span class="text-[10px] font-bold text-slate-400 uppercase tracking-wider">Date</span>
+                <p class="font-bold text-slate-800">Oct 24, 2026</p>
+            </div>
+            <div>
+                <span class="text-[10px] font-bold text-slate-400 uppercase tracking-wider">Venue</span>
+                <p class="font-bold text-slate-800">Lagos Oriental Hotel</p>
+            </div>
+        </div>
+
+        <div class="py-8 border-t border-dashed border-slate-200 text-center relative ticket-cutout">
+            <div class="bg-slate-50 p-6 rounded-3xl inline-block mb-4 border border-slate-100">
+                <div class="w-48 h-48 bg-white p-2 border border-slate-200 rounded-xl relative">
+                    <img src="https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=GAT-882910" alt="Ticket QR Code" class="w-full h-full">
+                    <div class="absolute inset-0 flex items-center justify-center">
+                        <div class="w-10 h-10 bg-white rounded-lg flex items-center justify-center shadow-lg border border-slate-100">
+                            <span class="text-brand-primary font-black text-xs">G</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <p class="text-[10px] font-bold text-slate-400 uppercase tracking-[0.3em]">Scan at Entrance</p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mt-4">
+            <button class="flex items-center justify-center gap-2 bg-slate-900 text-white py-4 rounded-2xl font-bold text-sm hover:bg-black transition">
+                <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M17.05 20.28c-.96.95-2.06 1.43-3.29 1.43-1.2 0-2.2-.38-3.26-1.14-1.05.76-2.11 1.14-3.2 1.14-1.26 0-2.38-.48-3.34-1.43C3.01 19.34 2.5 18.21 2.5 16.92c0-1.3.51-2.42 1.54-3.38l8.26-7.85 8.24 7.85c1.04.96 1.56 2.08 1.56 3.38 0 1.29-.52 2.42-1.55 3.36z"/></svg>
+                Add to Apple Wallet
+            </button>
+            <button class="flex items-center justify-center gap-2 bg-white border border-slate-200 text-slate-700 py-4 rounded-2xl font-bold text-sm hover:bg-slate-50 transition">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a2 2 0 002 2h12a2 2 0 002-2v-1m-4-4l-4 4m0 0l-4-4m4 4V4"></path></svg>
+                Download PDF
+            </button>
+        </div>
+      </div>
+    </div>
+
+    <div class="mt-12 bg-indigo-50 rounded-3xl p-8 border border-indigo-100">
+        <h3 class="font-bold text-brand-dark mb-4 flex items-center gap-2">
+            <svg class="w-5 h-5 text-brand-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+            Entry Instructions
+        </h3>
+        <ul class="space-y-3 text-sm text-slate-600">
+            <li class="flex gap-3">
+                <span class="font-bold text-brand-primary">1.</span>
+                Keep this page open or save the QR code to your phone's gallery.
+            </li>
+            <li class="flex gap-3">
+                <span class="font-bold text-brand-primary">2.</span>
+                Present the QR code at the <strong>VIP Gate</strong> for instant validation.
+            </li>
+            <li class="flex gap-3">
+                <span class="font-bold text-brand-primary">3.</span>
+                Valid ID may be required alongside your digital ticket.
+            </li>
+        </ul>
+    </div>
+
+    <div class="mt-12 text-center">
+        <a href="marketplace.html" class="text-sm font-bold text-brand-primary hover:underline">← Explore more events</a>
+    </div>
+
+  </main>
+
+  <footer class="py-10 text-center text-slate-400 text-[10px] uppercase tracking-widest font-bold">
+    Powered by Gatherra Platform
+  </footer>
+
+</body>
+</html>

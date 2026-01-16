@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Explore Events | Gatherra Marketplace</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: { sans: ['Inter', 'sans-serif'] },
+          colors: {
+            brand: {
+              dark: '#0f172a',
+              primary: '#4f46e5',
+              secondary: '#6366f1',
+              accent: '#f59e0b'
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    .glass { background: rgba(255, 255, 255, 0.8); backdrop-filter: blur(12px); }
+    .event-card:hover { transform: translateY(-8px); transition: all 0.3s ease; }
+    .category-pill:hover { background-color: #4f46e5; color: white; border-color: #4f46e5; transition: all 0.2s; }
+  </style>
+</head>
+
+<body class="bg-slate-50 text-slate-900 font-sans antialiased">
+
+  <header class="fixed w-full z-50 glass border-b border-slate-200">
+    <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+      <div class="flex items-center gap-2">
+        <div class="w-10 h-10 bg-brand-primary rounded-xl flex items-center justify-center text-white font-bold text-xl">G</div>
+        <span class="text-2xl font-bold tracking-tight text-brand-dark uppercase tracking-tighter">Gatherra</span>
+      </div>
+      <nav class="hidden lg:flex items-center space-x-10 text-sm font-semibold text-slate-600">
+        <a href="index.html" class="hover:text-brand-primary transition">Home</a>
+        <a href="features.html" class="hover:text-brand-primary transition">Features</a>
+        <a href="#" class="text-brand-primary font-bold">Explore Events</a>
+        <a href="pricing.html" class="hover:text-brand-primary transition">Pricing</a>
+      </nav>
+      <div class="hidden lg:flex items-center gap-4">
+        <button class="text-slate-600 text-sm font-bold hover:text-brand-primary">Sign In</button>
+        <button class="bg-brand-primary text-white px-6 py-2.5 rounded-full text-sm font-bold hover:shadow-lg transition">Create Event</button>
+      </div>
+    </div>
+  </header>
+
+  <section class="pt-32 pb-12 bg-white border-b border-slate-200">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="max-w-3xl mb-12">
+        <h1 class="text-4xl font-extrabold text-brand-dark mb-4">Discover Extraordinary <span class="text-brand-primary italic">Experiences.</span></h1>
+        <p class="text-slate-500">Browse and book tickets for the best conferences, concerts, and workshops in your community.</p>
+      </div>
+
+      <div class="flex flex-col md:flex-row gap-4 mb-8">
+        <div class="flex-grow relative">
+          <svg class="w-5 h-5 absolute left-4 top-1/2 -translate-y-1/2 text-slate-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path></svg>
+          <input type="text" placeholder="Search events, organizers, or keywords..." class="w-full pl-12 pr-4 py-4 rounded-2xl bg-slate-50 border border-slate-200 focus:outline-none focus:ring-2 focus:ring-brand-primary/20 transition">
+        </div>
+        <div class="md:w-64 relative">
+          <select class="w-full appearance-none px-4 py-4 rounded-2xl bg-slate-50 border border-slate-200 focus:outline-none focus:ring-2 focus:ring-brand-primary/20 transition">
+            <option>All Locations</option>
+            <option>Lagos, NG</option>
+            <option>Abuja, NG</option>
+            <option>Remote / Online</option>
+          </select>
+        </div>
+        <button class="bg-brand-dark text-white px-8 py-4 rounded-2xl font-bold hover:bg-slate-800 transition">Find Events</button>
+      </div>
+
+      <div class="flex flex-wrap gap-3">
+        <button class="category-pill px-5 py-2 rounded-full border border-slate-200 bg-white text-sm font-medium text-slate-600 transition">All Events</button>
+        <button class="category-pill px-5 py-2 rounded-full border border-slate-200 bg-white text-sm font-medium text-slate-600 transition">Conferences</button>
+        <button class="category-pill px-5 py-2 rounded-full border border-slate-200 bg-white text-sm font-medium text-slate-600 transition">Music & Concerts</button>
+        <button class="category-pill px-5 py-2 rounded-full border border-slate-200 bg-white text-sm font-medium text-slate-600 transition">Faith-Based</button>
+        <button class="category-pill px-5 py-2 rounded-full border border-slate-200 bg-white text-sm font-medium text-slate-600 transition">Workshops</button>
+        <button class="category-pill px-5 py-2 rounded-full border border-slate-200 bg-white text-sm font-medium text-slate-600 transition">Corporate</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="py-16">
+    <div class="max-w-7xl mx-auto px-6">
+      
+      <div class="flex items-center justify-between mb-10">
+        <h2 class="text-2xl font-bold text-brand-dark">Featured Events</h2>
+        <div class="flex gap-2">
+            <button class="p-2 rounded-full bg-white border border-slate-200 hover:bg-slate-50"><svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"></path></svg></button>
+            <button class="p-2 rounded-full bg-white border border-slate-200 hover:bg-slate-50"><svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg></button>
+        </div>
+      </div>
+
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+        
+        <div class="bg-white rounded-3xl border border-slate-100 overflow-hidden shadow-sm event-card flex flex-col">
+          <div class="h-48 bg-slate-200 relative">
+            <img src="https://images.unsplash.com/photo-1540575861501-7ad060e29ad3?auto=format&fit=crop&w=800&q=80" alt="Tech Summit" class="w-full h-full object-cover">
+            <div class="absolute top-4 left-4 bg-white/90 backdrop-blur px-3 py-1 rounded-lg text-xs font-bold text-brand-primary uppercase">Conference</div>
+          </div>
+          <div class="p-6 flex-grow">
+            <div class="flex gap-4 mb-4">
+                <div class="text-center">
+                    <span class="block text-xs font-bold text-brand-primary uppercase">Oct</span>
+                    <span class="block text-xl font-bold text-slate-900">24</span>
+                </div>
+                <div>
+                    <h3 class="font-bold text-lg text-slate-900 leading-tight mb-1">Global Tech Innovators Summit 2026</h3>
+                    <p class="text-xs text-slate-500">Lagos Oriental Hotel • 09:00 AM</p>
+                </div>
+            </div>
+            <p class="text-sm text-slate-600 line-clamp-2 mb-6">Join industry leaders for a two-day deep dive into AI, Blockchain, and the future of African tech ecosystems.</p>
+            <div class="flex items-center justify-between mt-auto pt-6 border-t border-slate-50">
+                <span class="text-lg font-bold text-slate-900">₦25,000</span>
+                <button class="bg-brand-primary/10 text-brand-primary px-5 py-2 rounded-xl text-sm font-bold hover:bg-brand-primary hover:text-white transition">Get Tickets</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-3xl border border-slate-100 overflow-hidden shadow-sm event-card flex flex-col">
+            <div class="h-48 bg-slate-200 relative">
+              <img src="https://images.unsplash.com/photo-1501281668745-f7f57925c3b4?auto=format&fit=crop&w=800&q=80" alt="Music Festival" class="w-full h-full object-cover">
+              <div class="absolute top-4 left-4 bg-white/90 backdrop-blur px-3 py-1 rounded-lg text-xs font-bold text-brand-primary uppercase">Music</div>
+            </div>
+            <div class="p-6 flex-grow">
+              <div class="flex gap-4 mb-4">
+                  <div class="text-center">
+                      <span class="block text-xs font-bold text-brand-primary uppercase">Nov</span>
+                      <span class="block text-xl font-bold text-slate-900">12</span>
+                  </div>
+                  <div>
+                      <h3 class="font-bold text-lg text-slate-900 leading-tight mb-1">Echoes in the Park: Afro-Jazz Night</h3>
+                      <p class="text-xs text-slate-500">Freedom Park, Lagos • 06:00 PM</p>
+                  </div>
+              </div>
+              <p class="text-sm text-slate-600 line-clamp-2 mb-6">An intimate evening of live afro-jazz performances under the stars. Featuring award-winning local artists.</p>
+              <div class="flex items-center justify-between mt-auto pt-6 border-t border-slate-50">
+                  <span class="text-lg font-bold text-slate-900">₦10,000</span>
+                  <button class="bg-brand-primary/10 text-brand-primary px-5 py-2 rounded-xl text-sm font-bold hover:bg-brand-primary hover:text-white transition">Get Tickets</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="bg-white rounded-3xl border border-slate-100 overflow-hidden shadow-sm event-card flex flex-col">
+            <div class="h-48 bg-slate-200 relative">
+              <img src="https://images.unsplash.com/photo-1523580494863-6f30312248f5?auto=format&fit=crop&w=800&q=80" alt="Workshop" class="w-full h-full object-cover">
+              <div class="absolute top-4 left-4 bg-white/90 backdrop-blur px-3 py-1 rounded-lg text-xs font-bold text-brand-primary uppercase">Workshop</div>
+            </div>
+            <div class="p-6 flex-grow">
+              <div class="flex gap-4 mb-4">
+                  <div class="text-center">
+                      <span class="block text-xs font-bold text-brand-primary uppercase">Oct</span>
+                      <span class="block text-xl font-bold text-slate-900">30</span>
+                  </div>
+                  <div>
+                      <h3 class="font-bold text-lg text-slate-900 leading-tight mb-1">Content Strategy for Creators</h3>
+                      <p class="text-xs text-slate-500">Virtual Event • 10:00 AM</p>
+                  </div>
+              </div>
+              <p class="text-sm text-slate-600 line-clamp-2 mb-6">Master the art of storytelling and audience growth in this intensive 4-hour digital workshop.</p>
+              <div class="flex items-center justify-between mt-auto pt-6 border-t border-slate-50">
+                  <span class="text-lg font-bold text-green-600 uppercase italic">Free</span>
+                  <button class="bg-brand-primary/10 text-brand-primary px-5 py-2 rounded-xl text-sm font-bold hover:bg-brand-primary hover:text-white transition">Register</button>
+              </div>
+            </div>
+          </div>
+
+      </div>
+
+      <div class="mt-16 text-center">
+        <button class="px-10 py-4 border-2 border-slate-200 rounded-2xl font-bold text-slate-600 hover:bg-slate-100 transition">View All Events</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="py-24 bg-brand-dark text-white rounded-[4rem] mx-6 mb-12 overflow-hidden relative">
+    <div class="absolute top-0 right-0 w-96 h-96 bg-brand-primary/20 rounded-full blur-3xl"></div>
+    <div class="max-w-4xl mx-auto px-6 text-center relative z-10">
+        <h2 class="text-3xl font-bold mb-4">Never Miss a Moment.</h2>
+        <p class="text-slate-400 mb-10">Get notified about the latest events and exclusive early-bird tickets curated for you.</p>
+        <div class="flex flex-col sm:flex-row gap-3 max-w-lg mx-auto">
+            <input type="email" placeholder="Enter your email" class="flex-grow px-6 py-4 rounded-2xl bg-white/10 border border-white/10 text-white focus:outline-none focus:ring-2 focus:ring-brand-primary">
+            <button class="bg-brand-primary px-8 py-4 rounded-2xl font-bold hover:bg-brand-secondary transition">Subscribe</button>
+        </div>
+    </div>
+  </section>
+
+  <footer class="bg-slate-50 text-slate-500 py-16 border-t border-slate-200">
+    <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-8">
+      <div class="flex items-center gap-2">
+        <div class="w-8 h-8 bg-brand-primary rounded-lg flex items-center justify-center text-white font-bold text-sm">G</div>
+        <span class="text-xl font-bold text-brand-dark tracking-tighter uppercase">Gatherra</span>
+      </div>
+      <div class="flex gap-8 text-sm font-medium">
+        <a href="#" class="hover:text-brand-primary transition">About</a>
+        <a href="#" class="hover:text-brand-primary transition">Privacy</a>
+        <a href="#" class="hover:text-brand-primary transition">Terms</a>
+        <a href="#" class="hover:text-brand-primary transition">Support</a>
+      </div>
+      <div class="text-xs">© 2026 Gatherra. Discover excellence.</div>
+    </div>
+  </footer>
+
+</body>
+</html>
